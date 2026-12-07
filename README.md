@@ -1,6 +1,6 @@
-# UK Business Website Templates
+# Free Business Website Templates
 
-Free, responsive, multi-page **HTML/CSS website templates** for UK small businesses — dental practices, vets, solicitors, trades, salons, care agencies and more.
+Free, responsive, multi-page **HTML/CSS website templates** for small businesses — dental practices, vets, solicitors, trades, salons, care agencies and more.
 
 Every template is a complete, ready-to-edit website: no frameworks, no build step and no page builder. Open `index.html` in a browser, change the text and images, and upload it to any web host.
 
@@ -27,6 +27,9 @@ Every template is a complete, ready-to-edit website: no frameworks, no build ste
 
 ## ✨ What's included
 
+> The demo content is written for UK businesses (UK spelling, .co.uk contact details, UK-style regulations), but the layouts work for any country — just change the text.
+
+
 - Complete multi-page websites, not single landing pages
 - Fully responsive layouts for mobile, tablet and desktop
 - Clean, semantic HTML and plain CSS — easy to read and customise
@@ -36,8 +39,8 @@ Every template is a complete, ready-to-edit website: no frameworks, no build ste
 ## 🚀 How to use
 
 ```bash
-git clone https://github.com/sukumarwp/uk-business-website-templates.git
-cd uk-business-website-templates/templates/dental
+git clone https://github.com/sukumarwp/free-business-website-templates.git
+cd free-business-website-templates/templates/dental
 ```
 
 1. Open `index.html` in your browser to preview.
@@ -50,14 +53,4 @@ Some templates load photos from [Pexels](https://www.pexels.com/license/) (free 
 
 ## 🤝 Contributing
 
-Contributions are welcome — new industry templates, accessibility fixes, performance improvements or bug fixes. Please open an issue first for larger changes, then send a pull request.
-
-## 📄 License
-
-Code is released under the [MIT License](LICENSE). Business names and content in the demos are fictional.
-
-## 👤 Author
-
-**Sukumar Mahato** — WordPress & web developer · [sukumarwp.com](https://sukumarwp.com) · [Mahatosoft](https://mahatosoft.com)
-
-If these templates help you, please ⭐ the repo!
+Contributions are very welcome — new industry templates, accessibility fixes, performance improvements or bug fixes. Beginners welcome too: look for issues labelled [`good first issue`](https://github.com/sukumarwp/free-business-website-templates/labels/good%20first%20issue). See [CONTRIBUTING.md](CONTRIBUTING.md) for how to get started.
