@@ -1,0 +1,1 @@
+Original vector-style artwork created for this fictional demo, rasterised to local WebP. No stock photo downloads were available. No real people are depicted. Hero: 1800 × 1200. Detail illustrations: 900 × 650.
